@@ -1,0 +1,250 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f5f5f5;
+}
+
+header {
+    background-color: #007bff;
+    padding: 12px 20px;
+    color: white;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+header ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 18px;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+header a {
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    padding: 5px;
+}
+
+header a:hover {
+    text-decoration: underline;
+}
+
+.comic-detail {
+    max-width: 800px;
+    margin: 0 auto;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    flex: 1;
+}
+
+.comic-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.chapter-button {
+    padding: 10px 20px;
+    background-color: #f0f0f0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.chapter-button:hover {
+    background-color: #007bff;
+    color: white;
+    border-color: #007bff;
+}
+
+.comic-info-wrapper {
+    display: flex; 
+    align-items: flex-start;
+    gap: 25px;
+    margin: 30px 0; 
+    flex-wrap: wrap; 
+}
+
+.comic-info-wrapper img {
+    max-width: 300px; 
+    height: auto; 
+    border-radius: 10px; 
+    width: 100%;
+}
+
+.comic-info {
+    flex: 1; 
+    font-size: 16px; 
+    line-height: 1.6; 
+    max-width: 600px; 
+}
+
+.comic-info table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+    table-layout: fixed;
+}
+
+.comic-info td {
+    padding: 8px 10px;
+    border: 1px solid #e0e0e0;
+    vertical-align: top;
+    overflow-wrap: break-word;
+    line-height: 1.5;
+}
+
+.comic-info td:first-child {
+    font-weight: bold;
+    background-color: #f7f7f7;
+    width: 32%;
+}
+
+.comic-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.comic-tags button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 6px 12px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.3s ease;
+}
+
+.comic-tags button:hover {
+    background-color: #0056b3;
+}
+
+.chapter-button:focus-visible {
+    outline: 2px solid #0056b3;
+    outline-offset: 3px;
+}
+
+.comic-tags button:focus-visible {
+    outline: 2px solid #0056b3;
+    outline-offset: 3px;
+}
+
+footer {
+    text-align: center;
+    background-color: #333;
+    color: white;
+    padding: 10px 0;
+}
+
+@media screen and (max-width: 768px) {
+    header {
+        padding: 10px 15px;
+    }
+
+    header ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px;
+        margin-top: 5px;
+        padding: 5px 0;
+    }
+
+    header a {
+        display: inline-block;
+    }
+
+    .header-container {
+        justify-content: center;
+    }
+   
+    .comic-header {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 15px;
+    }
+
+    .chapter-button {
+        width: 100%;
+        text-align: center;
+        padding: 8px 15px;
+    }
+
+    .comic-info table td:first-child {
+        width: 40%;
+    }
+    .comic-info-wrapper {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .comic-info-wrapper img {
+        max-width: 85%;
+        margin-bottom: 15px; 
+    }
+
+    .comic-info {
+        font-size: 15px; 
+        text-align: left; 
+        max-width: 100%;
+        line-height: 1.5;
+    }
+
+    .comic-info table {
+        margin-bottom: 15px;
+        font-size: 14px;
+    }
+
+    .comic-tags {
+        justify-content: center;
+        gap: 8px;
+    }
+
+    .comic-tags button {
+        font-size: 13px;
+        padding: 6px 10px;
+    }
+
+    .comic-detail {
+        padding: 15px;
+    }
+
+    .comic-info td {
+        padding: 7px 8px;
+    }
+
+    .comic-info td:first-child {
+        font-size: 13px;
+    }
+
+    footer {
+        padding: 10px 12px;
+        font-size: 13px;
+    }
+
+    footer p {
+        margin: 0;
+    }
+}
